@@ -1,6 +1,6 @@
 // При локальном тестировании сервер работает по этому адресу.
 // Позже мы поменяем его на адрес из Render.
-const API_URL = 'http://127.0.0.1:5000/api';
+const API_URL = 'https://news-portal-6zkk.onrender.com/api';
 
 // --- ЛОГИКА ДЛЯ ГЛАВНОЙ СТРАНИЦЫ (index.html) ---
 async function loadNews() {
